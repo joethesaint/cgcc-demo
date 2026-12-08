@@ -11,18 +11,31 @@
     <!-- Preload critical fonts for LCP optimization -->
     <link rel="preload" href="/cgcc-demo/assets/maven-pro-variable-C_Ca0Pis.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="/cgcc-demo/assets/inter-variable-Dx4kXJAl.woff2" as="font" type="font/woff2" crossorigin>
-    <script type="module" crossorigin src="/cgcc-demo/assets/index-CBIb-98P.js"></script>
+    <script type="module" crossorigin src="/cgcc-demo/assets/index-Dx6Fkhej.js"></script>
     <link rel="modulepreload" crossorigin href="/cgcc-demo/assets/rolldown-runtime-XKyaHtl9.js">
     <link rel="modulepreload" crossorigin href="/cgcc-demo/assets/vendor-vue-BOBPrjOP.js">
     <link rel="modulepreload" crossorigin href="/cgcc-demo/assets/appStore-Bh41U6w9.js">
     <link rel="modulepreload" crossorigin href="/cgcc-demo/assets/apiError-jqJV95Dl.js">
-    <link rel="modulepreload" crossorigin href="/cgcc-demo/assets/mockData-DX75tcSC.js">
-    <link rel="modulepreload" crossorigin href="/cgcc-demo/assets/apiMode-6_CRMz9W.js">
-    <link rel="modulepreload" crossorigin href="/cgcc-demo/assets/dataMode-vDu_Zuov.js">
+    <link rel="modulepreload" crossorigin href="/cgcc-demo/assets/member-5mAm02wB.js">
+    <link rel="modulepreload" crossorigin href="/cgcc-demo/assets/apiMode-Drh_Y4Lk.js">
+    <link rel="modulepreload" crossorigin href="/cgcc-demo/assets/dataMode-DTI-gpqa.js">
     <link rel="modulepreload" crossorigin href="/cgcc-demo/assets/departments-9ZnTeI5N.js">
-    <link rel="stylesheet" crossorigin href="/cgcc-demo/assets/index-CmwywESx.css">
+    <link rel="stylesheet" crossorigin href="/cgcc-demo/assets/index-BnIx4_Lw.css">
   </head>
   <body class="antialiased transition-colors duration-200">
-    <div id="app"></div>
+    <div id="app">
+      <!-- Shown until the app starts (Vue replaces everything inside #app), so a slow phone sees the CGCC mark at
+           once instead of a blank page (Director, 24 Nov 2026). Static HTML and inline styles only: the CSP allows no
+           inline script. No motion. Neutral on purpose: the first page may be sign-in, register or the dashboard. -->
+      <div
+        role="status"
+        aria-label="Loading CGCC IMS"
+        style="min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;background:#f8fafc;color:#475569;font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif"
+      >
+        <img src="/cgcc-demo/favicon.svg" alt="" width="56" height="56" style="border-radius:12px;box-shadow:0 1px 3px rgba(15,23,42,.12)">
+        <p style="margin:0;font-size:15px;font-weight:600;letter-spacing:.01em">CGCC IMS</p>
+        <p style="margin:0;font-size:13px">Loading…</p>
+      </div>
+    </div>
   </body>
 </html>
