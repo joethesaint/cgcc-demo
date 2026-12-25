@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-XKyaHtl9.js";var t=e({tokenMemberId:()=>n}),n=e=>{let t=String(e??``).split(`.`)[1];if(!t)return null;try{return JSON.parse(globalThis.atob(t.replace(/-/g,`+`).replace(/_/g,`/`).padEnd(Math.ceil(t.length/4)*4,`=`)))?.mid??null}catch{return null}};export{t as n,n as t};
