@@ -1,0 +1,1 @@
+var e=/^[0-9a-f]{8}-[0-9a-f]{4}-/i,t=t=>e.test(String(t??``)),n=e=>t(e)?`Ref ${String(e).slice(0,8)}`:String(e??``);export{n,t};
